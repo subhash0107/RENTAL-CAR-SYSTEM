@@ -1,0 +1,35 @@
+# Bike Rental System
+
+class CarRent:
+
+    def __init__(self.stock)
+    self.stock = stock
+
+    def ShowCar(self):
+        print("Total Cars:",self.stock)
+
+    def rentCar(self,quantity):
+
+        if quantity <=0:
+            print("Please Enter the positive value or greater them zero")
+        elif quantity > self.stock
+        print("Enter the value(less than stock)")
+        else:
+            self.stock = self.stock-quantity
+            print("Total price:",quantity * 100)
+            print("Total Cars",self.stock)
+
+        White True:
+            obj = CarRent(100)
+            user_input = int(input("
+            1->Display Stock
+            2->Rent a Car
+            3->Exit
+                                   "))
+            if user_input == 1:
+               obj.ShowCar()
+            elif user_input == 2:
+               n = int(input("Enter The Rent Car :->"))
+               obj.rentCar(n)
+            else:
+                 break                  
